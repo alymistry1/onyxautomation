@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  /* Warm white base — cozy, not sterile */
+  --color-background: #F5F4F1;
+  --color-foreground: #1A1A1A;
+  --color-card: #FFFFFF;
+  --color-border: #E8E5DF;
+  --color-border-light: #F0EDE8;
+  --color-muted: #8A8780;
+  --color-muted-dark: #5C5A55;
+
+  /* Onyx brand — orange, logo only */
+  --color-accent: #F5A623;
+  --color-accent-light: #F7B84E;
+  --color-accent-dark: #E09010;
+  --color-accent-bg: #FFF8EB;
+
+  /* Vibrant palette */
+  --color-green: #10B981;
+  --color-green-bg: #ECFDF5;
+  --color-green-vibrant: #059669;
+  --color-amber: #F59E0B;
+  --color-amber-bg: #FFFBEB;
+  --color-purple: #8B5CF6;
+  --color-purple-bg: #F5F3FF;
+  --color-red: #EF4444;
+  --color-red-bg: #FEF2F2;
+  --color-blue: #3B82F6;
+  --color-blue-bg: #EFF6FF;
+  --color-teal: #14B8A6;
+  --color-teal-bg: #F0FDFA;
+  --color-pink: #EC4899;
+  --color-pink-bg: #FDF2F8;
+  --color-indigo: #6366F1;
+  --color-indigo-bg: #EEF2FF;
+
+  /* Input focus */
+  --color-focus: #6366F1;
+  --color-focus-ring: rgba(99, 102, 241, 0.15);
+
+  /* Call Prep — soft blue-gray */
+  --color-callprep-bg: #F8FAFC;
+  --color-callprep-border: #E2E8F0;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Status badge styles — vibrant colors */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: lowercase;
+  letter-spacing: 0.02em;
+}
+
+.badge-new {
+  background: var(--color-green-bg);
+  color: var(--color-green);
+}
+
+.badge-contacted {
+  background: var(--color-blue-bg);
+  color: var(--color-blue);
+}
+
+.badge-appointment {
+  background: var(--color-purple-bg);
+  color: var(--color-purple);
+}
+
+.badge-won {
+  background: #ECFDF5;
+  color: #059669;
+}
+
+.badge-lost {
+  background: var(--color-red-bg);
+  color: var(--color-red);
+  opacity: 0.7;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4D4D4;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A3A3A3;
+}
+
+/* Card base — clean with warm border */
+.card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+/* Mono numbers */
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Transition defaults */
+.transition-default {
+  transition: all 150ms ease;
+}
+
+/* Onyx brand button — orange, only for login */
+.btn-onyx {
+  background: linear-gradient(135deg, #F5A623, #E09010);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 200ms ease;
+  box-shadow: 0 2px 8px rgba(245, 166, 35, 0.2);
+}
+
+.btn-onyx:hover {
+  box-shadow: 0 4px 12px rgba(245, 166, 35, 0.3);
+  transform: translateY(-1px);
+}
+
+/* Primary action — indigo */
+.btn-primary {
+  background: #6366F1;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 200ms ease;
+  box-shadow: 0 2px 6px rgba(99, 102, 241, 0.2);
+}
+
+.btn-primary:hover {
+  background: #4F46E5;
+  box-shadow: 0 4px 10px rgba(99, 102, 241, 0.3);
+}
+
+/* Change indicator pills */
+.change-positive {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--color-green-bg);
+  color: var(--color-green);
+}
+
+.change-negative {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--color-red-bg);
+  color: var(--color-red);
+}
